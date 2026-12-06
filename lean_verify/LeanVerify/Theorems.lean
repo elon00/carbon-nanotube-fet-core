@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms carbon_nanotube_fet_core_reentrancy_blocked
+#print axioms carbon_nanotube_fet_core_underpaid_rejected
+#print axioms carbon_nanotube_fet_core_zero_owner_rejected
+#print axioms carbon_nanotube_fet_core_mint_preserves_cap
+#print axioms carbon_nanotube_fet_core_mint_conserves_supply_diff
+end LeanVerify
